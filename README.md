@@ -75,4 +75,4 @@ Have a look at [LICENSE.md](LICENSE.md) and thanks [ISTAT](https://www.istat.it/
 
 ## Outro
 
-I hope this repository was interesting and thank you for taking the time to check it out. On my website you can find an [article](https://www.simonerigoni.net/) about it, on Medium a [story](https://medium.com/@simone-rigoni01/visualize-istat-data-with-microsoft-power-bi-faef3594c155) and on my Blogspot you can find the same [post](https://simonerigoni01.blogspot.com/) in Italian. Let me know if you have any question and if you like the content that I create feel free to [buy me a coffee](https://www.buymeacoffee.com/simonerigoni).
+I hope this repository was interesting and thank you for taking the time to check it out. On Medium you can find a [story](https://medium.com/@simone-rigoni01/visualize-istat-data-with-microsoft-power-bi-faef3594c155) about it. Let me know if you have any question and if you like the content that I create feel free to [buy me a coffee](https://www.buymeacoffee.com/simonerigoni).
