@@ -8,7 +8,10 @@ The goal is to get some insights about the regional distribution of population i
 
 ## Software and Libraries
 
-This project uses Python 3.15.
+This project uses the following software:
+
+- [Microsoft Power BI](https://powerbi.microsoft.com/en-us/): to visualize data
+- [Python](https://www.python.org/) 3.15
 
 ## Data
 
